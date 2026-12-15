@@ -82,6 +82,7 @@ include("gridsynth_extra.jl")
 Reexport.@reexport import .GridSynthExtra: gridsynth_matrix_to_cyclic
 
 # For compiling workflows for statically-compiled-like latency
+# (disabled; re-adding it requires PrecompileTools in [deps] and [compat])
 # using PrecompileTools: @setup_workload, @compile_workload
 # include("precompile.jl")
 
